@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <circle cx="60" cy="60" r="60" fill="#161311"/>
+  <circle cx="60" cy="60" r="52" fill="none" stroke="#ff5b14" stroke-width="3"/>
+  <text x="60" y="76" text-anchor="middle" font-family="Impact, 'Arial Black', sans-serif" font-size="50" fill="#f1ebe3">77</text>
+  <text x="60" y="93" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="11" letter-spacing="2" fill="#ffb347">GARAGEM</text>
+</svg>

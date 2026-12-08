@@ -1,0 +1,545 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Cacau & Cravo Confeitaria · Confeitaria autoral em São José dos Campos</title>
+<meta name="description" content="Cacau & Cravo Confeitaria, por Lia Moraes: bolos, tortas e sobremesas sob encomenda em São José dos Campos. Empresa fictícia, projeto conceito da Conspectus.">
+<link rel="icon" href="img/confeiteira-perfil.jpg">
+<style>
+@font-face {
+  font-family: 'Gloock';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fontes/Gloock-normal-400-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Gloock';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fontes/Gloock-normal-400-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Karla';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fontes/Karla-italic-400-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Karla';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fontes/Karla-italic-400-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Karla';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fontes/Karla-normal-400-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Karla';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fontes/Karla-normal-400-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Karla';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(fontes/Karla-normal-700-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Karla';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(fontes/Karla-normal-700-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Mrs Saint Delafield';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fontes/MrsSaintDelafield-normal-400-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Mrs Saint Delafield';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fontes/MrsSaintDelafield-normal-400-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+:root {
+  --creme: #f7f1e8; --papel: #fcf9f4; --chocolate: #2b1810; --choc-2: #3b2318; --cacau: #8a4b2a; --caramelo: #c98a3c; --pistache: #9bb26b;
+  --tinta: #2b1810; --suave: #7b6658; --linha: #e7dccd;
+  --serif: 'Gloock', Georgia, serif; --assina: 'Mrs Saint Delafield', cursive; --texto: 'Karla', system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--papel); color: var(--tinta); font: 400 17px/1.65 var(--texto); -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+img { max-width: 100%; display: block; }
+a { color: inherit; }
+button, input, textarea { font: inherit; color: inherit; }
+.cx { width: min(1200px, 100% - 40px); margin: 0 auto; }
+.previa { background: var(--chocolate); color: #e3d2c3; font-size: 13px; text-align: center; padding: 8px 16px; line-height: 1.45; }
+.previa b { color: #fff; }
+
+.topo { position: sticky; top: 0; z-index: 40; background: rgba(252,249,244,.9); backdrop-filter: blur(12px); border-bottom: 1px solid var(--linha); }
+.topo .cx { display: flex; align-items: center; gap: 26px; height: 74px; }
+.marca { text-decoration: none; display: flex; align-items: baseline; gap: 10px; }
+.marca b { font: 400 30px/1 var(--serif); letter-spacing: -.01em; }
+.marca span { font: 400 26px/1 var(--assina); color: var(--cacau); }
+.topo nav { margin-left: auto; display: flex; gap: 28px; }
+.topo nav a { text-decoration: none; font-size: 15px; font-weight: 700; color: var(--suave); }
+.topo nav a:hover { color: var(--tinta); }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; border: 0; border-radius: 999px; padding: 15px 26px; font-weight: 700; font-size: 16px; text-decoration: none; cursor: pointer; transition: transform .25s, background .25s, box-shadow .25s; white-space: nowrap; }
+.btn:hover { transform: translateY(-2px); }
+.btn svg { width: 20px; height: 20px; flex: none; }
+.btn-choc { background: var(--chocolate); color: #fff; box-shadow: 0 14px 30px -16px rgba(43,24,16,.9); }
+.btn-choc:hover { background: var(--cacau); }
+.btn-linha { background: transparent; box-shadow: inset 0 0 0 1.5px var(--tinta); }
+.btn-whats { background: #1f9d55; color: #fff; }
+.topo .btn { padding: 11px 20px; font-size: 15px; }
+
+/* abertura */
+.abertura { padding: 70px 0 100px; position: relative; }
+.abertura .cx { display: grid; grid-template-columns: 1.05fr .95fr; gap: 70px; align-items: center; }
+.kicker { font-size: 13px; font-weight: 700; letter-spacing: .26em; text-transform: uppercase; color: var(--cacau); }
+h1 { font: 400 clamp(48px, 6.4vw, 92px)/.98 var(--serif); letter-spacing: -.025em; margin: 22px 0 44px; }
+h1 em { font-style: normal; color: var(--cacau); }
+h1 .ass { font: 400 1.05em/0 var(--assina); color: var(--caramelo); letter-spacing: 0; display: inline-block; transform: translateY(.08em); }
+.abertura p.sub { font-size: 19px; color: var(--suave); max-width: 30em; margin: 0 0 32px; }
+.acoes { display: flex; flex-wrap: wrap; gap: 12px; }
+.numeros { display: flex; gap: 40px; margin-top: 44px; padding-top: 26px; border-top: 1px solid var(--linha); }
+.numeros b { display: block; font: 400 38px/1 var(--serif); }
+.numeros span { font-size: 14px; color: var(--suave); }
+
+.vitrine-topo { position: relative; justify-self: end; width: min(470px, 100%); }
+.vitrine-topo .moldura { position: relative; aspect-ratio: 4/5.4; border-radius: 240px 240px 26px 26px; overflow: hidden; box-shadow: 0 50px 90px -50px rgba(43,24,16,.9); background: #e9d5d0; }
+.vitrine-topo .moldura img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 70%; transform: scale(1.08); animation: respira 14s ease-in-out infinite alternate; }
+@keyframes respira { to { transform: scale(1.0) translateY(-1%); } }
+.calda { position: absolute; left: 0; right: 0; top: -1px; height: 46%; pointer-events: none; }
+.calda path { fill: var(--chocolate); }
+.calda .gota { transform-box: fill-box; transform-origin: top; animation: escorre 3.2s cubic-bezier(.5,0,.2,1) both; }
+@keyframes escorre { from { transform: scaleY(.05); } }
+.selo { position: absolute; left: -46px; bottom: 60px; width: 132px; height: 132px; border-radius: 50%; background: var(--papel); display: grid; place-items: center; box-shadow: 0 20px 40px -20px rgba(43,24,16,.7); }
+.selo svg { position: absolute; inset: 8px; width: calc(100% - 16px); height: calc(100% - 16px); animation: gira 22s linear infinite; }
+@keyframes gira { to { transform: rotate(360deg); } }
+.selo text { font: 700 10.5px var(--texto); letter-spacing: .32em; fill: var(--cacau); text-transform: uppercase; }
+.selo img { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; }
+.legenda-foto { position: absolute; right: 18px; bottom: 16px; color: #fff; font: italic 400 14px var(--texto); text-shadow: 0 1px 4px rgba(0,0,0,.5); }
+
+/* camadas */
+.camadas { background: var(--chocolate); color: #f3e7dc; position: relative; }
+.camadas .trilho { height: 260vh; }
+.camadas .fixo { position: sticky; top: 74px; height: calc(100vh - 74px); display: grid; align-items: center; overflow: hidden; }
+.camadas .cx { display: grid; grid-template-columns: 1fr 1fr; gap: 70px; align-items: center; }
+.camadas .kicker { color: var(--caramelo); }
+.camadas h2 { font: 400 clamp(40px, 5vw, 70px)/1 var(--serif); margin: 18px 0 20px; color: #fff; letter-spacing: -.02em; }
+.camadas h2 em { font-style: normal; color: var(--caramelo); }
+.camadas p { color: #cdb9a8; font-size: 18px; max-width: 28em; margin: 0 0 30px; }
+.contador { display: flex; align-items: baseline; gap: 14px; }
+.contador b { font: 400 110px/0.9 var(--serif); color: #fff; font-variant-numeric: tabular-nums; min-width: 1.3em; }
+.contador span { font-size: 15px; letter-spacing: .2em; text-transform: uppercase; color: var(--caramelo); }
+.barra-camadas { display: flex; gap: 4px; margin-top: 18px; max-width: 360px; }
+.barra-camadas i { flex: 1; height: 6px; border-radius: 3px; background: rgba(255,255,255,.12); transition: background .3s; }
+.barra-camadas i.on { background: var(--caramelo); }
+.fatia { position: relative; aspect-ratio: 1; border-radius: 28px; overflow: hidden; background: #1c0f09; box-shadow: 0 40px 80px -40px rgba(0,0,0,.9); }
+.fatia img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.fatia .base { filter: grayscale(1) brightness(.25); }
+.fatia .cor { clip-path: inset(var(--corte, 100%) 0 0 0); transition: clip-path .15s linear; }
+.fatia .linha-corte { position: absolute; left: 0; right: 0; top: var(--corte, 100%); height: 2px; background: linear-gradient(90deg, transparent, var(--caramelo), transparent); box-shadow: 0 0 18px 2px rgba(201,138,60,.8); transition: top .15s linear; }
+
+/* criações */
+.secao { padding: 120px 0; }
+.titulo { font: 400 clamp(40px, 5vw, 68px)/1 var(--serif); letter-spacing: -.02em; margin: 16px 0 16px; }
+.titulo em { font-style: normal; color: var(--cacau); }
+.lead { color: var(--suave); font-size: 18px; max-width: 36em; margin: 0; }
+.cabeca { display: flex; justify-content: space-between; align-items: end; gap: 30px; flex-wrap: wrap; }
+.filtros { display: flex; gap: 8px; flex-wrap: wrap; }
+.filtros button { border: 0; background: transparent; border-radius: 999px; padding: 9px 18px; font-weight: 700; font-size: 15px; cursor: pointer; box-shadow: inset 0 0 0 1px var(--linha); transition: background .2s, color .2s; }
+.filtros button[aria-pressed="true"] { background: var(--chocolate); color: #fff; box-shadow: none; }
+.galeria { margin-top: 46px; columns: 3; column-gap: 20px; }
+.peca { break-inside: avoid; margin: 0 0 20px; position: relative; border-radius: 20px; overflow: hidden; background: var(--creme); transition: opacity .35s, transform .35s; }
+.peca.some { display: none; }
+.peca img { width: 100%; transition: transform 1.2s cubic-bezier(.2,.7,.2,1); }
+.peca:hover img { transform: scale(1.05); }
+.peca figcaption { position: absolute; inset: auto 0 0 0; padding: 60px 20px 18px; background: linear-gradient(transparent, rgba(30,15,8,.85)); color: #fff; display: flex; align-items: end; justify-content: space-between; gap: 12px; }
+.peca figcaption b { font: 400 23px/1.1 var(--serif); }
+.peca figcaption small { display: block; font-size: 13px; color: #e8d6c6; margin-top: 4px; }
+.coracao { flex: none; width: 44px; height: 44px; border-radius: 50%; border: 0; background: rgba(255,255,255,.18); backdrop-filter: blur(6px); display: grid; place-items: center; cursor: pointer; transition: background .2s, transform .2s; }
+.coracao svg { width: 22px; height: 22px; fill: none; stroke: #fff; stroke-width: 2; transition: fill .2s; }
+.coracao[aria-pressed="true"] { background: #fff; }
+.coracao[aria-pressed="true"] svg { fill: #c0392b; stroke: #c0392b; }
+.coracao.bate { animation: bate .4s; }
+@keyframes bate { 40% { transform: scale(1.3); } }
+.dica { margin-top: 10px; font-size: 15px; color: var(--suave); }
+.dica b { color: var(--tinta); }
+
+/* encomenda */
+.encomenda { background: var(--creme); }
+.encomenda .grade { display: grid; grid-template-columns: .9fr 1.1fr; gap: 70px; align-items: start; margin-top: 10px; }
+.encomenda .foto { border-radius: 26px; overflow: hidden; position: sticky; top: 110px; box-shadow: 0 40px 70px -40px rgba(43,24,16,.8); }
+.encomenda .foto img { width: 100%; aspect-ratio: 4/5; object-fit: cover; }
+.ficha { background: var(--papel); border-radius: 26px; padding: 40px; box-shadow: 0 30px 60px -40px rgba(43,24,16,.5); }
+.campo { margin-bottom: 28px; }
+.campo > label, .campo > .rot { display: block; font-size: 13px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: var(--cacau); margin-bottom: 12px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chips button { border: 0; background: #fff; border-radius: 999px; padding: 10px 18px; font-size: 15px; font-weight: 700; cursor: pointer; box-shadow: inset 0 0 0 1px var(--linha); transition: background .2s, color .2s; }
+.chips button[aria-pressed="true"] { background: var(--chocolate); color: #fff; box-shadow: none; }
+.pessoas { display: flex; align-items: center; gap: 18px; }
+.pessoas input { flex: 1; accent-color: var(--cacau); }
+.pessoas output { font: 400 34px/1 var(--serif); min-width: 3.4em; }
+.pessoas output small { font: 400 14px var(--texto); color: var(--suave); }
+.ficha input[type="date"], .ficha textarea { width: 100%; border: 0; border-radius: 14px; background: #fff; box-shadow: inset 0 0 0 1px var(--linha); padding: 14px 16px; font-size: 16px; outline: none; }
+.ficha textarea { min-height: 90px; resize: vertical; }
+.ficha input:focus, .ficha textarea:focus { box-shadow: inset 0 0 0 2px var(--cacau); }
+.favoritas { display: flex; flex-wrap: wrap; gap: 8px; min-height: 44px; }
+.favoritas span { display: inline-flex; align-items: center; gap: 8px; background: #fff; border-radius: 999px; padding: 6px 14px 6px 6px; font-size: 14px; font-weight: 700; box-shadow: inset 0 0 0 1px var(--linha); animation: entra .35s both; }
+.favoritas span img { width: 30px; height: 30px; border-radius: 50%; object-fit: cover; }
+.favoritas em { font-style: normal; color: var(--suave); font-size: 15px; }
+@keyframes entra { from { opacity: 0; transform: scale(.8); } }
+.ficha .btn { width: 100%; padding: 18px; font-size: 17px; }
+.ficha .nota { text-align: center; color: var(--suave); font-size: 14px; margin: 14px 0 0; }
+
+/* autora */
+.autora .cx { display: grid; grid-template-columns: .85fr 1.15fr; gap: 80px; align-items: center; }
+.autora .retrato { position: relative; }
+.autora .retrato img { border-radius: 26px; width: 100%; aspect-ratio: 4/5; object-fit: cover; object-position: 50% 80%; }
+.autora .assinatura { position: absolute; right: -30px; bottom: -30px; font: 400 72px/1 var(--assina); color: var(--cacau); background: var(--papel); padding: 10px 26px 0; border-radius: 20px; transform: rotate(-4deg); }
+.autora blockquote { margin: 26px 0; font: 400 clamp(26px, 2.6vw, 36px)/1.25 var(--serif); }
+.autora p { color: var(--suave); font-size: 18px; margin: 0 0 26px; max-width: 32em; }
+.ebook { display: flex; gap: 18px; align-items: center; background: var(--creme); border-radius: 20px; padding: 18px 22px; margin-top: 10px; text-decoration: none; transition: transform .25s; }
+.ebook:hover { transform: translateX(6px); }
+.ebook b { display: block; font: 400 21px/1.2 var(--serif); }
+.ebook span { font-size: 14px; color: var(--suave); }
+.ebook i { margin-left: auto; font-style: normal; font-size: 24px; color: var(--cacau); }
+
+footer { background: var(--chocolate); color: #bba595; font-size: 13px; padding: 34px 0 110px; }
+footer .cx { display: flex; flex-direction: column; gap: 8px; }
+footer a { color: #fff; }
+
+.flutua { position: fixed; right: 22px; bottom: 22px; z-index: 50; display: inline-flex; align-items: center; gap: 10px; padding: 14px 20px 14px 16px; border-radius: 999px; background: #1f9d55; color: #fff; font-weight: 700; text-decoration: none; box-shadow: 0 14px 30px -10px rgba(0,0,0,.5); transform: translateY(150%); transition: transform .35s; }
+.flutua svg { width: 24px; height: 24px; }
+.flutua.mostra { transform: none; }
+.flutua b { font-size: 14px; }
+.flutua .n { background: #fff; color: #1f9d55; border-radius: 999px; padding: 0 8px; font-size: 13px; }
+
+.surge { opacity: 0; transform: translateY(34px); transition: opacity .9s, transform .9s cubic-bezier(.2,.7,.2,1); }
+.surge.visto { opacity: 1; transform: none; }
+
+@media (max-width: 960px) {
+  .topo nav { display: none; }
+  .topo .btn { margin-left: auto; }
+  .abertura { padding: 34px 0 80px; }
+  .abertura .cx, .camadas .cx, .encomenda .grade, .autora .cx { grid-template-columns: 1fr; gap: 40px; }
+  .vitrine-topo { justify-self: center; order: -1; width: min(380px, 100%); }
+  .selo { left: -10px; width: 104px; height: 104px; }
+  .selo img { width: 50px; height: 50px; }
+  .galeria { columns: 2; column-gap: 12px; }
+  .peca { margin-bottom: 12px; border-radius: 14px; }
+  .camadas .trilho { height: 220vh; }
+  .camadas .cx { gap: 22px; }
+  .camadas h2 { font-size: 34px; margin: 10px 0; }
+  .camadas p { font-size: 15px; margin-bottom: 14px; }
+  .contador b { font-size: 64px; }
+  .fatia { width: min(330px, 80vw); justify-self: center; border-radius: 20px; }
+  .encomenda .foto { display: none; }
+  .ficha { padding: 26px 20px; }
+  .autora .assinatura { right: 10px; font-size: 54px; }
+  .secao { padding: 80px 0; }
+  .flutua b { display: none; }
+}
+@media (max-width: 520px) {
+  .cx { width: calc(100% - 32px); }
+  .marca span { display: none; }
+  .numeros { gap: 22px; }
+  .numeros b { font-size: 30px; }
+  .peca figcaption { padding: 40px 10px 10px; }
+  .peca figcaption b { font-size: 16px; }
+  .peca figcaption small { display: none; }
+  .coracao { width: 34px; height: 34px; }
+  .coracao svg { width: 17px; height: 17px; }
+  .flutua { right: 14px; bottom: 14px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .surge { opacity: 1; transform: none; }
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="whats" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></symbol>
+  <symbol id="cora" viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.6-9.3-9.2C1.4 8 3.5 4.5 7 4.5c2 0 3.6 1.1 5 3 1.4-1.9 3-3 5-3 3.5 0 5.6 3.5 4.3 6.8-1.8 4.6-9.3 9.2-9.3 9.2Z"/></symbol>
+</svg>
+
+<header class="topo">
+  <div class="cx">
+    <a class="marca" href="#"><b>Cacau &amp; Cravo</b><span>confeitaria</span></a>
+    <nav><a href="#criacoes">Criações</a><a href="#encomenda">Encomendas</a><a href="#autora">A confeiteira</a></nav>
+    <a class="btn btn-choc" href="#encomenda">Encomendar</a>
+  </div>
+</header>
+
+<main>
+<section class="abertura">
+  <div class="cx">
+    <div>
+      <div class="kicker">Confeitaria autoral · São José dos Campos</div>
+      <h1>Doce que faz a gente <em>parar e olhar</em> <span class="ass">duas vezes.</span></h1>
+      <p class="sub">Bolos em camadas, tortas e sobremesas criados por Lia Moraes. Sob encomenda, para a ocasião que merece ser lembrada.</p>
+      <div class="acoes"><a class="btn btn-choc" href="#encomenda">Fazer uma encomenda</a><a class="btn btn-linha" href="#criacoes">Ver as criações</a></div>
+      <div class="numeros"><div><b>3 dias</b><span>de antecedência, de preferência</span></div><div><b>Entrega</b><span>em São José e região</span></div></div>
+    </div>
+    <div class="vitrine-topo">
+      <div class="moldura">
+        <img src="img/chocolate-escorrendo.jpg" alt="Bolo alto com calda de chocolate escorrendo e rosetas de ganache" fetchpriority="high">
+        <svg class="calda" viewBox="0 0 470 300" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M0 0H470V34C452 34 448 40 446 52 444 64 438 66 432 52 428 40 420 36 404 38 392 40 390 46 389 70 388 98 380 104 372 92 366 82 368 54 352 44 336 36 320 40 314 50 308 60 306 76 300 76 294 76 292 58 286 48 278 36 262 34 246 40 236 44 234 60 233 112 232 138 222 146 214 132 208 120 210 70 200 54 192 42 178 38 164 42 150 46 146 60 144 74 142 86 132 88 128 74 124 60 120 46 104 40 88 36 76 44 72 58 68 72 66 96 56 96 46 96 44 66 38 54 30 40 16 34 0 34Z"/>
+          <path class="gota" d="M233 100C233 120 232 150 226 170 222 186 214 186 211 172 208 156 210 120 214 100Z"/>
+          <path class="gota" style="animation-delay:.6s" d="M389 64C389 80 390 100 386 118 383 130 376 130 374 120 372 108 372 86 374 70Z"/>
+          <path class="gota" style="animation-delay:1.1s" d="M66 90C66 104 64 124 60 134 57 142 50 142 49 134 48 122 49 104 52 92Z"/>
+        </svg>
+        <span class="legenda-foto">calda de chocolate</span>
+      </div>
+      <div class="selo"><svg viewBox="0 0 100 100" aria-hidden="true"><defs><path id="circ" d="M50 50m-38 0a38 38 0 1 1 76 0a38 38 0 1 1-76 0"/></defs><text><textPath href="#circ" textLength="236">por Lia Moraes · autoral ·</textPath></text></svg><img src="img/confeiteira-perfil.jpg" alt="Cheesecake de mirtilo da Lia"></div>
+    </div>
+  </div>
+</section>
+
+<section class="camadas" data-camadas>
+  <div class="trilho">
+    <div class="fixo">
+      <div class="cx">
+        <div>
+          <div class="kicker">Camada por camada</div>
+          <h2>Paciência <em>em fatias.</em></h2>
+          <p>Mel, creme, chocolate, crepe. Bolo em camadas pede tempo e mão firme. É aí que a Lia gosta de estar.</p>
+          <div class="contador"><b data-contador>0</b><span>camadas</span></div>
+          <div class="barra-camadas" data-barra></div>
+        </div>
+        <div class="fatia" data-fatia>
+          <img class="base" src="img/bolo-camadas.jpg" alt="" aria-hidden="true">
+          <img class="cor" src="img/bolo-camadas.jpg" alt="Fatia de bolo de mel com muitas camadas finas de massa e creme">
+          <span class="linha-corte"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="secao" id="criacoes">
+  <div class="cx">
+    <div class="cabeca">
+      <div>
+        <div class="kicker surge">Criações</div>
+        <h2 class="titulo surge">Da bancada <em>para a sua mesa.</em></h2>
+        <p class="lead surge">Algumas das criações que saem da cozinha da Lia. Toque no coração das que você quer provar: elas entram no pedido de encomenda.</p>
+      </div>
+      <div class="filtros surge" data-filtros></div>
+    </div>
+    <div class="galeria" data-galeria></div>
+  </div>
+</section>
+
+<section class="secao encomenda" id="encomenda">
+  <div class="cx">
+    <div class="kicker surge">Encomendas</div>
+    <h2 class="titulo surge">Conta pra gente <em>o que está planejando.</em></h2>
+    <p class="lead surge">Preencha em um minuto. O pedido chega no WhatsApp da Cacau &amp; Cravo já organizado, e a conversa segue por lá.</p>
+    <div class="grade" style="margin-top:46px">
+      <div class="foto surge"><img src="img/caixas.jpg" alt="Bandeja de doces finos sortidos pronta para entrega" loading="lazy"></div>
+      <form class="ficha surge" data-ficha onsubmit="return false">
+        <div class="campo"><span class="rot">Ocasião</span><div class="chips" data-ocasiao></div></div>
+        <div class="campo"><label for="pessoas">Para quantas pessoas</label><div class="pessoas"><input id="pessoas" type="range" min="4" max="80" step="2" value="15" data-pessoas><output data-pessoas-saida>15 <small>pessoas</small></output></div></div>
+        <div class="campo"><label for="data">Para quando</label><input id="data" type="date" data-data></div>
+        <div class="campo"><span class="rot">Criações que você curtiu</span><div class="favoritas" data-favoritas></div></div>
+        <div class="campo"><label for="obs">Algum detalhe?</label><textarea id="obs" placeholder="Sabor, tema, restrição alimentar, frase no bolo…" data-obs></textarea></div>
+        <a class="btn btn-whats" data-enviar href="#" target="_blank" rel="noopener"><svg><use href="#whats"/></svg>Enviar pelo WhatsApp</a>
+        <p class="nota">Valores e disponibilidade são combinados pelo WhatsApp.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="secao autora" id="autora">
+  <div class="cx">
+    <div class="retrato surge"><img src="img/confeiteira.jpg" alt="Mãos da Lia finalizando um cheesecake de mirtilo com calda" loading="lazy"><span class="assinatura">Lia Moraes</span></div>
+    <div>
+      <div class="kicker surge">A confeiteira</div>
+      <blockquote class="surge">“Bolo bom é o que acaba antes da foto.” A Lia começou fazendo sobremesa para a família. Hoje faz para a festa dos outros.</blockquote>
+      <p class="surge">Sobremesa individual, bolo de festa, torta para o domingo: cada encomenda é feita para a ocasião, com fruta da estação e chocolate de verdade.</p>
+      <a class="ebook surge" href="#criacoes"><div><b>Cardápio da estação</b><span>veja as criações e marque as suas</span></div><i>→</i></a>
+      <div class="acoes surge" style="margin-top:22px"><a class="btn btn-linha" href="#encomenda">Fazer uma encomenda</a></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="cx">
+  <span>Cacau &amp; Cravo Confeitaria · por Lia Moraes · São José dos Campos/SP · encomendas pelo WhatsApp</span>
+  <span>Empresa fictícia, criada como projeto conceito. Fotos: Unsplash.</span>
+  <span>Site feito pela <a href="https://www.instagram.com/conspectustecnologia/" target="_blank" rel="noopener"><b>Conspectus</b></a></span>
+</div></footer>
+
+<a class="flutua" data-flutua href="#encomenda"><svg><use href="#whats"/></svg><b>Encomendar</b><span class="n" data-flutua-n hidden></span></a>
+
+<script>
+(() => {
+  const FONE = '5514998481185';
+  const wa = (txt) => 'https://wa.me/' + FONE + '?text=' + encodeURIComponent(txt);
+  const calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // ---------- criações ----------
+  const PECAS = [
+    ['torta-limao', 'Torta de limão', 'Tortas', 'merengue maçaricado'],
+    ['torta-pistache', 'Torta de pistache', 'Tortas', 'com pétalas de rosa'],
+    ['tiramisu', 'Tiramisù na taça', 'Sobremesas', 'café e cacau'],
+    ['crepe-camadas', 'Bolo de crepe', 'Bolos', 'chocolate e cookies'],
+    ['figo-amora', 'Figo & amora', 'Bolos', 'creme de mascarpone'],
+    ['brigadeiro', 'Brigadeiro belga', 'Docinhos', 'chocolate meio amargo'],
+    ['naked-cake', 'Naked cake de figo', 'Bolos', 'dois andares, para casamento'],
+    ['bolo-banana', 'Bolo de banana', 'Bolos', 'com glacê e chips de banana'],
+    ['torta-chocolate', 'Torta de chocolate', 'Tortas', 'ganache e laranja'],
+    ['pavlova', 'Pavlova de morango', 'Sobremesas', 'merengue e frutas'],
+    ['docinhos', 'Docinhos de festa', 'Docinhos', 'brigadeiro e ganache'],
+    ['cheesecake', 'Cheesecake', 'Tortas', 'calda de mirtilo'],
+    ['rocambole', 'Rocambole', 'Sobremesas', 'pistache & chocolate'],
+    ['creme-brulee', 'Crème brûlée', 'Sobremesas', 'fava de baunilha'],
+    ['torta-abobora', 'Torta de abóbora', 'Tortas', 'com especiarias'],
+  ];
+  const galeria = document.querySelector('[data-galeria]'), filtros = document.querySelector('[data-filtros]');
+  const favs = new Set();
+  galeria.innerHTML = PECAS.map(([f, n, c, d], i) => '<figure class="peca surge" data-cat="' + c + '" style="transition-delay:' + (i % 3) * 80 + 'ms"><img src="img/' + f + '.jpg" alt="' + n + ', ' + d + '" loading="lazy"><figcaption><div><b>' + n + '</b><small>' + d + '</small></div><button type="button" class="coracao" data-fav="' + i + '" aria-pressed="false" aria-label="Quero provar ' + n + '"><svg><use href="#cora"/></svg></button></figcaption></figure>').join('');
+  const CATS = ['Tudo', 'Bolos', 'Tortas', 'Sobremesas', 'Docinhos'];
+  let cat = 'Tudo';
+  filtros.innerHTML = CATS.map((c) => '<button type="button" data-c="' + c + '" aria-pressed="' + (c === cat) + '">' + c + '</button>').join('');
+  filtros.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-c]'); if (!b) return; cat = b.dataset.c;
+    filtros.querySelectorAll('[data-c]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+    galeria.querySelectorAll('.peca').forEach((p) => { p.classList.toggle('some', cat !== 'Tudo' && p.dataset.cat !== cat); p.classList.add('visto'); });
+  });
+  galeria.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-fav]'); if (!b) return;
+    const i = +b.dataset.fav;
+    favs.has(i) ? favs.delete(i) : favs.add(i);
+    b.setAttribute('aria-pressed', String(favs.has(i)));
+    b.classList.remove('bate'); void b.offsetWidth; b.classList.add('bate');
+    atualiza();
+  });
+
+  // ---------- encomenda ----------
+  const OCASIOES = ['Aniversário', 'Natal e Ano Novo', 'Casamento ou noivado', 'Evento da empresa', 'Presente', 'Só porque sim'];
+  let ocasiao = OCASIOES[0];
+  const oc = document.querySelector('[data-ocasiao]');
+  oc.innerHTML = OCASIOES.map((o) => '<button type="button" data-o="' + o + '" aria-pressed="' + (o === ocasiao) + '">' + o + '</button>').join('');
+  oc.addEventListener('click', (e) => { const b = e.target.closest('[data-o]'); if (!b) return; ocasiao = b.dataset.o; oc.querySelectorAll('[data-o]').forEach((x) => x.setAttribute('aria-pressed', String(x === b))); atualiza(); });
+  const pessoas = document.querySelector('[data-pessoas]'), saida = document.querySelector('[data-pessoas-saida]');
+  const data = document.querySelector('[data-data]'), obs = document.querySelector('[data-obs]');
+  const hoje = new Date(); data.min = hoje.toISOString().slice(0, 10);
+  [pessoas, data, obs].forEach((el) => el.addEventListener('input', atualiza));
+  const favEl = document.querySelector('[data-favoritas]'), enviar = document.querySelector('[data-enviar]');
+  const nFlutua = document.querySelector('[data-flutua-n]');
+  function atualiza() {
+    saida.innerHTML = pessoas.value + ' <small>pessoas</small>';
+    const lista = [...favs].map((i) => PECAS[i]);
+    favEl.innerHTML = lista.length ? lista.map(([f, n]) => '<span><img src="img/' + f + '.jpg" alt="">' + n + '</span>').join('') : '<em>Nenhuma ainda. Toque no coração das fotos lá em cima.</em>';
+    nFlutua.hidden = !lista.length; nFlutua.textContent = lista.length;
+    const quando = data.value ? data.value.split('-').reverse().join('/') : 'a combinar';
+    const linhas = ['Olá, Lia! Vi o site da Cacau & Cravo e quero fazer uma encomenda:', '', '• Ocasião: ' + ocasiao, '• Para ' + pessoas.value + ' pessoas', '• Data: ' + quando];
+    if (lista.length) linhas.push('• Criações que curti: ' + lista.map((x) => x[1]).join(', '));
+    if (obs.value.trim()) linhas.push('• Detalhes: ' + obs.value.trim());
+    enviar.href = wa(linhas.join('\n'));
+  }
+  atualiza();
+
+  // ---------- camadas: o bolo se revela com a rolagem ----------
+  const sec = document.querySelector('[data-camadas]'), fatia = document.querySelector('[data-fatia]'), contador = document.querySelector('[data-contador]');
+  const TOTAL = 20, barra = document.querySelector('[data-barra]');
+  barra.innerHTML = '<i></i>'.repeat(TOTAL);
+  const tracos = [...barra.children];
+  function rola() {
+    const r = sec.getBoundingClientRect(), total = r.height - innerHeight;
+    const k = Math.min(1, Math.max(0, -r.top / (total * 0.85)));
+    const n = Math.round(k * TOTAL);
+    fatia.style.setProperty('--corte', (100 - k * 100) + '%');
+    contador.textContent = n;
+    tracos.forEach((t, i) => t.classList.toggle('on', i < n));
+  }
+  addEventListener('scroll', rola, { passive: true }); rola();
+
+  // ---------- revelações e botão flutuante ----------
+  const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('visto'); io.unobserve(e.target); } }), { threshold: 0.1 });
+  document.querySelectorAll('.surge').forEach((el) => io.observe(el));
+  const flutua = document.querySelector('[data-flutua]');
+  const enc = document.querySelector('#encomenda');
+  let vendoEnc = false;
+  new IntersectionObserver(([e]) => { vendoEnc = e.isIntersecting; mostra(); }).observe(enc);
+  const ab = document.querySelector('.abertura'); let vendoAb = true;
+  new IntersectionObserver(([e]) => { vendoAb = e.isIntersecting; mostra(); }).observe(ab);
+  function mostra() { flutua.classList.toggle('mostra', !vendoAb && !vendoEnc); }
+})();
+</script>
+<!-- demonstração: o botão do WhatsApp não envia nada -->
+<style>
+#demo-zap{position:fixed;inset:0;z-index:2147483000;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(5,8,20,.62);backdrop-filter:blur(4px);font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+#demo-zap.aberto{display:flex}
+#demo-zap .caixa{width:100%;max-width:420px;background:#fff;color:#1d1d1f;border-radius:18px;box-shadow:0 30px 80px rgba(0,0,0,.45);overflow:hidden}
+#demo-zap .topo{background:#075e54;color:#fff;padding:14px 18px;font-weight:600;font-size:15px;display:flex;align-items:center;gap:10px}
+#demo-zap .topo svg{width:22px;height:22px;flex:none}
+#demo-zap .conversa{background:#ece5dd;padding:18px;max-height:46vh;overflow:auto}
+#demo-zap .balao{margin-left:auto;max-width:92%;background:#dcf8c6;border-radius:10px 2px 10px 10px;padding:10px 12px;font-size:14px;line-height:1.45;white-space:pre-wrap;word-break:break-word;box-shadow:0 1px 1px rgba(0,0,0,.12)}
+#demo-zap .nota{padding:16px 18px 6px;font-size:14px;line-height:1.5;color:#3a3a3c}
+#demo-zap .nota b{color:#1d1d1f}
+#demo-zap button{display:block;margin:10px 18px 18px auto;border:0;border-radius:10px;background:#25d366;color:#05301a;font-weight:700;font-size:14px;padding:11px 18px;cursor:pointer}
+</style>
+<div id="demo-zap" role="dialog" aria-modal="true" aria-label="Demonstração do WhatsApp">
+  <div class="caixa">
+    <div class="topo"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.2.1.6-.1 1.2z"/></svg>Mensagem pronta para a empresa</div>
+    <div class="conversa"><div class="balao" id="demo-zap-texto"></div></div>
+    <p class="nota"><b>Este é um site de demonstração.</b> No site de verdade, este botão abre o WhatsApp da empresa com a mensagem acima já escrita. É só o cliente tocar em enviar.</p>
+    <button type="button" id="demo-zap-ok">Entendi</button>
+  </div>
+</div>
+<script>
+(function(){
+  var caixa=document.getElementById('demo-zap'),texto=document.getElementById('demo-zap-texto');
+  function fechar(){caixa.classList.remove('aberto');}
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a[href*="wa.me"],a[href*="api.whatsapp.com"],a[href*="whatsapp://"]');
+    if(!a)return;
+    e.preventDefault();e.stopImmediatePropagation();
+    var msg='';try{msg=new URL(a.href,location.href).searchParams.get('text')||'';}catch(_){}
+    texto.textContent=msg||'Olá! Vi o site e gostaria de mais informações.';
+    caixa.classList.add('aberto');
+  },true);
+  var abrir=window.open;
+  window.open=function(u){if(typeof u==='string'&&/wa\.me|api\.whatsapp\.com/.test(u)){var m='';try{m=new URL(u).searchParams.get('text')||'';}catch(_){}texto.textContent=m||'Olá! Vi o site e gostaria de mais informações.';caixa.classList.add('aberto');return null;}return abrir.apply(window,arguments);};
+  document.getElementById('demo-zap-ok').addEventListener('click',fechar);
+  caixa.addEventListener('click',function(e){if(e.target===caixa)fechar();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')fechar();});
+})();
+</script>
+</body>
+</html>

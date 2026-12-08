@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <path id="arco-cima" d="M38 100a62 62 0 0 1 124 0"/>
+    <path id="arco-baixo" d="M30 100a70 70 0 0 0 140 0"/>
+  </defs>
+  <circle cx="100" cy="100" r="100" fill="#3a2216"/>
+  <circle cx="100" cy="100" r="88" fill="none" stroke="#eaa53b" stroke-width="2.5"/>
+  <text font-family="Impact, 'Arial Black', sans-serif" font-size="25" letter-spacing="3" fill="#f5e9d6" text-anchor="middle"><textPath href="#arco-cima" startOffset="50%">CAFÉ PAUSA</textPath></text>
+  <text font-family="Georgia, serif" font-style="italic" font-size="15" letter-spacing="2" fill="#eaa53b" text-anchor="middle" dy="13"><textPath href="#arco-baixo" startOffset="50%">Sorocaba · desde 2019</textPath></text>
+  <g fill="none" stroke="#f5e9d6" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M66 98h54v14a27 27 0 0 1-54 0z"/>
+    <path d="M120 104h6a10 10 0 0 1 0 20h-9"/>
+    <path d="M60 146h66"/>
+  </g>
+  <g fill="#eaa53b">
+    <rect x="80" y="70" width="7" height="20" rx="3.5"/>
+    <rect x="98" y="70" width="7" height="20" rx="3.5"/>
+  </g>
+</svg>
