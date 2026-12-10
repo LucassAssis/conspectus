@@ -272,6 +272,7 @@ html.travado { overflow: hidden; }
 .caixa-parceria p { color: #c9cfe6; margin-top: 14px; font-size: 19px; max-width: 620px; }
 
 /* todash */
+.link-todash { color: inherit; font-weight: 600; text-decoration: underline; text-decoration-color: var(--ambar-2); text-underline-offset: 4px; }
 .todash { padding: 0 0 40px; overflow-x: clip; }
 .faixa-todash { display: grid; grid-template-columns: 1.45fr 1fr; gap: 56px; align-items: center; border-top: 1px solid var(--linha); border-bottom: 1px solid var(--linha); padding: 56px 0; }
 .janela-todash { position: relative; isolation: isolate; }
@@ -357,8 +358,8 @@ html.travado { overflow: hidden; }
     <nav>
       <a href="#trabalhos">Projetos</a>
       <a href="#entrega">O que está incluso</a>
-      <a href="#parceria">Parceiro</a>
       <a href="#todash">ToDash</a>
+      <a href="#parceria">Parceiro</a>
     </nav>
     <a class="btn" href="#contato">Contato</a>
   </div>
@@ -371,7 +372,7 @@ html.travado { overflow: hidden; }
     <div class="envolve">
       <div class="texto">
         <h1>Seu negócio merece<br>um site <span class="grad">feito para&nbsp;ele.</span></h1>
-        <p>Somos a Conspectus, uma empresa de tecnologia de Botucatu (SP), especializada na criação de sites personalizados que conectam empresas aos seus clientes.</p>
+        <p>Somos a Conspectus, uma empresa de tecnologia de Botucatu (SP), especializada na criação de sites personalizados que conectam empresas aos seus clientes, e criadora do <a class="link-todash" href="#todash">ToDash</a>.</p>
         <div class="acoes">
           <a class="btn" href="#trabalhos">Conheça nossos projetos</a>
           <a class="btn btn-linha" href="#parceria">Seja nosso parceiro</a>
@@ -410,18 +411,6 @@ html.travado { overflow: hidden; }
     </div>
   </section>
 
-  <section class="parceria" id="parceria">
-    <div class="envolve">
-      <div class="caixa-parceria surge">
-        <div>
-          <h2>Vamos trabalhar juntos?</h2>
-          <p>Podemos complementar seus serviços oferecendo sites personalizados para seus clientes.</p>
-        </div>
-        <a class="btn" href="#contato">Vamos conversar sobre uma parceria</a>
-      </div>
-    </div>
-  </section>
-
   <section class="todash" id="todash">
     <div class="envolve">
       <div class="faixa-todash surge">
@@ -435,8 +424,20 @@ html.travado { overflow: hidden; }
             <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 10h1M14 10h1M9 14h1M14 14h1M10 21v-3h4v3"/></svg>Todas as empresas e filiais num lugar só</li>
             <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v12M7 11l5 5 5-5M4 20h16"/></svg>Exporte em PDF, Excel ou apresentação</li>
           </ul>
-          <a class="btn btn-linha" href="https://todash.com.br" target="_blank" rel="noopener">Conhecer o ToDash</a>
+          <a class="btn" href="https://todash.com.br" target="_blank" rel="noopener">Conhecer o ToDash</a>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="parceria" id="parceria">
+    <div class="envolve">
+      <div class="caixa-parceria surge">
+        <div>
+          <h2>Vamos trabalhar juntos?</h2>
+          <p>Podemos complementar seus serviços oferecendo sites personalizados para seus clientes.</p>
+        </div>
+        <a class="btn" href="#contato">Vamos conversar sobre uma parceria</a>
       </div>
     </div>
   </section>
